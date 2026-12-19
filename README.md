@@ -1,3 +1,7 @@
+> **No longer maintained.** BlueRival no longer works on this project. It stays here for reference: it gets no fixes, no security updates and no new releases. BlueRival's maintained open-source projects are at https://bluerival.com/oss.
+>
+> This repository is BlueRival's fork of [jprichardson/string.js](https://github.com/jprichardson/string.js). Look there for the project itself.
+
 [string.js](http://stringjs.com)
 =========
 
@@ -1092,6 +1096,3 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 [aboutjp]: http://about.me/jprichardson
 [twitter]: http://twitter.com/jprichardson
 [procbits]: http://procbits.com
-
-
-
